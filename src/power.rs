@@ -6,9 +6,9 @@ use crate::api::values::{Amount, Limit};
 use crate::api::{State, opposite, vec_of};
 use crate::cfg;
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockEntityPart, BlockPart, BlockState, ClientHost, Compound, Direction, ENERGY, EnergyHandler, LevelRef, ModEnergyBuffer, Registrar, ServerHost, Tag, Transaction};
-use rapier3d_f64::glamx;
+use crate::glamx;
 
 pub(super) const MOTOR: &str = "createaddition:electric_motor";
 pub(super) const ALTERNATOR: &str = "createaddition:alternator";
@@ -52,7 +52,7 @@ pub(super) fn register(r: &mut dyn Registrar) {
         above: Some("⟳"),
         format: "%s",
         min: 1,
-        max: Limit::Set(cfg::CRAFTS_MOTOR_RANGE),
+        max: Limit::Fixed(cfg::CRAFTS_MOTOR_RANGE.get()),
         step: 1,
         default: 32,
         clipboard: "Settings",

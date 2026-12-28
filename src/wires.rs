@@ -6,9 +6,9 @@ use crate::api::goggles::{AQUA, GRAY, Target, Tooltip, WHITE};
 use crate::api::{State, opposite, vec_of};
 use crate::cfg;
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockEntityPart, BlockPart, BlockState, ClientHost, Compound, ENERGY, EnergyHandler, HostTransaction, InteractionResult, ItemStack, LevelRef, PlayerRef, Registrar, ServerHost, SoundSource, Tag, Transaction};
-use rapier3d_f64::glamx;
+use crate::glamx;
 
 const SMALL: &str = "createaddition:connector";
 const LIGHT: &str = "createaddition:small_light_connector";

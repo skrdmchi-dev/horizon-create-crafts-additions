@@ -1,8 +1,8 @@
 //! What flows through the wires (`WireGraph`, `EnergyNetwork`): connectors joined by wires share one buffer.
 //! What is pushed in during one tick can be pulled out in the next.
 
-use glamx::IVec3;
-use rapier3d_f64::glamx;
+use crate::glamx::IVec3;
+use crate::glamx;
 use std::collections::HashMap;
 use std::sync::Mutex;
 

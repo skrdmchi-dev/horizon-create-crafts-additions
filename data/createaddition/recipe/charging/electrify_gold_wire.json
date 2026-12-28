@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "physblock:addon",
-      "mod": "createaddition"
-    }
-  ],
   "type": "createaddition:charging",
   "energy": 18000,
   "ingredients": [

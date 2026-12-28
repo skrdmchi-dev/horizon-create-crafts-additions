@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "physblock:addon",
-      "mod": "createaddition"
-    }
-  ],
   "type": "create:filling",
   "ingredients": [
     "createaddition:cake_base_baked",

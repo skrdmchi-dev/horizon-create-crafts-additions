@@ -6,9 +6,9 @@ use crate::api::kinetics::{KineticBlock, attach, set_generated_speed, set_stress
 use crate::api::values::{self, Amount, Limit, Modes, Number};
 use crate::api::{State, vec_of};
 use crate::{cfg, kinetics};
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockEntityPart, BlockPart, BlockState, ClientHost, Compound, Hand, InteractionResult, ModEnergyBuffer, Registrar, ServerHost, Tag};
-use rapier3d_f64::glamx;
+use crate::glamx;
 use std::collections::HashMap;
 use std::sync::{LazyLock, Mutex};
 
@@ -158,7 +158,7 @@ static SPEED_BOX: LazyLock<Number> = LazyLock::new(|| {
         above: Some("⟳"),
         format: "%s",
         min: 1,
-        max: Limit::Set(cfg::CRAFTS_MOTOR_RANGE),
+        max: Limit::Fixed(cfg::CRAFTS_MOTOR_RANGE.get()),
         step: 1,
         default: 32,
         clipboard: "Settings",

@@ -1,10 +1,4 @@
 {
-  "neoforge:conditions": [
-    {
-      "type": "physblock:addon",
-      "mod": "createaddition"
-    }
-  ],
   "type": "create:mechanical_crafting",
   "accept_mirrored": false,
   "category": "misc",

@@ -5,9 +5,9 @@ use crate::api::values::{Amount, Limit};
 use crate::api::{State, vec_of};
 use crate::cfg;
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockEntityPart, BlockPart, BlockState, ClientHost, Compound, ModEnergyBuffer, Registrar, ServerHost, Tag};
-use rapier3d_f64::glamx;
+use crate::glamx;
 use std::collections::HashMap;
 use std::sync::Mutex;
 
@@ -67,7 +67,7 @@ pub(super) fn register(r: &mut dyn Registrar) {
         above: None,
         format: "%s",
         min: 0,
-        max: Limit::Set(cfg::CRAFTS_PUMP_RANGE),
+        max: Limit::Fixed(cfg::CRAFTS_PUMP_RANGE.get()),
         step: 1,
         default: 32,
         clipboard: "Settings",
@@ -77,6 +77,7 @@ pub(super) fn register(r: &mut dyn Registrar) {
         },
     }
     .register(PUMP);
+    crate::api::fluids::register_pump(PUMP);
     crate::api::draw::load_model(RING);
     crate::api::wrench::allow(PUMP);
     crate::api::goggles::info(PUMP, |host, t, tip| {
@@ -139,7 +140,7 @@ impl BlockEntityPart for Pump {
             && !crate::plot::in_area(e.pos[0], e.pos[2])
             && let Some(f) = state.facing()
         {
-            running(|m| m.insert((dim, IVec3::from_array(e.pos)), (vec_of(f), speed)));
+            crate::api::fluids::report_pump(&dim, e.pos, f, speed);
         }
     }
 

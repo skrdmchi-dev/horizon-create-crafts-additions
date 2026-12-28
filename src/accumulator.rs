@@ -6,12 +6,12 @@
 use crate::api::goggles::{AQUA, GRAY, WHITE};
 use crate::api::{State, vec_of};
 use crate::cfg;
-use glamx::IVec3;
+use crate::glamx::IVec3;
 use mod_api::{
     BlockEntityPart, BlockPart, BlockUpdateFlags, ClientHost, Compound, Direction, ENERGY, EnergyHandler, Host, HostSide, HostTransaction, InteractionResult, ItemPart, LevelRef, Registrar,
     ServerHost, Tag, Transaction, UseOnEvent,
 };
-use rapier3d_f64::glamx;
+use crate::glamx;
 use std::collections::{HashMap, HashSet, VecDeque};
 use std::sync::{Mutex, OnceLock};
 use std::time::Instant;

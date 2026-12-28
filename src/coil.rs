@@ -4,9 +4,9 @@ use crate::api::goggles::{AQUA, GRAY, WHITE};
 use crate::api::{State, opposite, vec_of};
 use crate::cfg;
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{ActiveEffect, BlockEntityPart, BlockPart, BlockState, BlockUpdateFlags, Compound, EquipmentSlot, ItemResource, ItemStack, LevelRef, ModEnergyBuffer, Registrar, ServerHost, Tag};
-use rapier3d_f64::glamx;
+use crate::glamx;
 use std::collections::HashMap;
 use std::sync::Mutex;
 

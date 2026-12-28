@@ -7,9 +7,9 @@ use crate::api::values::{Amount, Limit};
 use crate::api::{Axis, State, opposite, vec_of};
 use crate::cfg;
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockEntityPart, BlockPart, BlockState, BlockUpdateFlags, ClientHost, Compound, Direction, ENERGY, EnergyHandler, InteractionResult, LevelRef, Registrar, ServerHost, SoundSource, Tag, Transaction};
-use rapier3d_f64::glamx;
+use crate::glamx;
 use std::collections::HashMap;
 use std::sync::Mutex;
 
@@ -266,7 +266,7 @@ pub(super) fn register(r: &mut dyn Registrar) {
             above: motor.then_some("⟳"),
             format: if motor { "%s" } else { "%s%" },
             min: i32::from(motor),
-            max: if motor { Limit::Set(cfg::CRAFTS_MOTOR_TERMINAL_RANGE) } else { Limit::Fixed(100) },
+            max: if motor { Limit::Fixed(cfg::CRAFTS_MOTOR_TERMINAL_RANGE.get()) } else { Limit::Fixed(100) },
             step: 1,
             default: if motor { 32 } else { 100 },
             clipboard: "Settings",

@@ -4,9 +4,9 @@ use super::{network, wires};
 use crate::api::goggles::{AQUA, GRAY, Target, Tooltip, WHITE};
 use crate::api::{State, vec_of};
 use crate::plotsrv::with_prop;
-use glamx::{DVec3, IVec3};
+use crate::glamx::{DVec3, IVec3};
 use mod_api::{BlockFace, BlockPart, BlockState, BlockUpdateFlags, ClientHost, Direction, LevelRef, Registrar, ServerHost, SupportType};
-use rapier3d_f64::glamx;
+use crate::glamx;
 
 pub(super) const RELAY: &str = "createaddition:redstone_relay";
 

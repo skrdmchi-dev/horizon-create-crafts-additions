@@ -1,10 +1,6 @@
 {
   "neoforge:conditions": [
     {
-      "type": "physblock:addon",
-      "mod": "createaddition"
-    },
-    {
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:tag_empty",
