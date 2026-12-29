@@ -1,4 +1,4 @@
-﻿id = "createaddition"
+id = "createaddition"
 name = "Create Crafts & Additions"
 version = "0.1.0"
 description = "Create Crafts & Additions port for Horizon, connects to physblock API"
