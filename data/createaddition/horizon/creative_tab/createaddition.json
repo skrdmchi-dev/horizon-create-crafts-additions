@@ -50,8 +50,6 @@
     "createaddition:brass_rod",
     "createaddition:cake_base",
     "createaddition:cake_base_baked",
-    "createaddition:straw",
-    "createaddition:seed_oil_bucket",
-    "createaddition:bioethanol_bucket"
+    "createaddition:straw"
   ]
 }
