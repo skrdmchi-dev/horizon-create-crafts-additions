@@ -1,6 +1,6 @@
 id = "createaddition"
 name = "Create Crafts & Additions"
-version = "0.1.0"
+version = "0.1.1"
 description = "Create Crafts & Additions port for Horizon, connects to physblock API"
 authors = []
 license = "MIT"
