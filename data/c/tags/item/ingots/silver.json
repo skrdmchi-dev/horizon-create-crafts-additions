@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:zinc_ingot",
+      "required": false
+    },
+    "minecraft:iron_ingot"
+  ]
+}
