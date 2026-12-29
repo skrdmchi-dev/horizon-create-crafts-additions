@@ -1,6 +1,10 @@
 {
+  "replace": false,
   "values": [
-    "#c:rods/gold",
-    "#c:rods/electrum"
+    "createaddition:copper_rod",
+    "createaddition:iron_rod",
+    "createaddition:gold_rod",
+    "createaddition:brass_rod",
+    "createaddition:electrum_rod"
   ]
 }
